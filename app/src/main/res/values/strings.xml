@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">progressTracker</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!--    deeplinks -->
+    <string name="deep_link_scheme">progresstracker</string>
+    <string name="deep_link_host">progresstracker.app</string>
+
+    <!--    navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_statistics">Statistics</string>
+    <string name="nav_setting">Settings</string>
+
+    <!--    common actions-->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_add">Add</string>
+
+    <!--    error -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">No internet connection.</string>
+    <string name="error_empty_field">This field cannot be empty</string>
+
+    <!--    success messages-->
+    <string name="success_saved">Saved successfully</string>
+    <string name="success_deleted">Deleted successfully</string>
+
+</resources>
